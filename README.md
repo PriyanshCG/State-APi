@@ -346,3 +346,7 @@ Priyansh Patel
 ## 📜 License
 
 This project is for educational purposes.
+
+
+## postman documantation
+https://documenter.getpostman.com/view/50839212/2sBXcHhyfM
